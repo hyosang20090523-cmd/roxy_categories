@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[ 최저가 / 1+1 ] 록시 비법샵 — 전체 카탈로그</title>
+  <style>
+    :root {
+      --bg-base: #0b0d12;
+      --bg-surface: rgba(22, 26, 36, 0.72);
+      --bg-card: rgba(28, 33, 46, 0.65);
+      --bg-card-hover: rgba(38, 45, 62, 0.85);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(129, 140, 248, 0.45);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent-indigo: #6366f1;
+      --accent-violet: #8b5cf6;
+      --accent-cyan: #22d3ee;
+      --accent-emerald: #10b981;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.16), transparent 38%),
+        radial-gradient(circle at 85% 20%, rgba(139, 92, 246, 0.14), transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(34, 211, 238, 0.08), transparent 45%);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(11, 13, 18, 0.82);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      background: linear-gradient(135deg, var(--accent-indigo), var(--accent-violet));
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+    }
+
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      color: #ffffff;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      max-width: 560px;
+      justify-content: flex-end;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      max-width: 340px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px 14px 10px 38px;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-primary);
+      font-size: 14px;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent-indigo);
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-indigo), var(--accent-violet));
+      border: none;
+      box-shadow: 0 4px 16px rgba(99, 102, 241, 0.35);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .layout {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 24px;
+    }
+
+    aside {
+      position: sticky;
+      top: 88px;
+      max-height: calc(100vh - 112px);
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .sidebar-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 16px;
+      backdrop-filter: blur(14px);
+    }
+
+    .sidebar-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      padding: 0 8px;
+    }
+
+    .cat-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .cat-btn {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.18s ease;
+    }
+
+    .cat-btn:hover {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-primary);
+    }
+
+    .cat-btn.active {
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.24), rgba(139, 92, 246, 0.18));
+      border-color: rgba(129, 140, 248, 0.38);
+      color: #ffffff;
+    }
+
+    .cat-count {
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-secondary);
+    }
+
+    .cat-btn.active .cat-count {
+      background: rgba(99, 102, 241, 0.4);
+      color: #fff;
+    }
+
+    main {
+      min-width: 0;
+    }
+
+    .hero-banner {
+      background: linear-gradient(135deg, rgba(30, 35, 54, 0.88), rgba(20, 24, 38, 0.92));
+      border: 1px solid rgba(129, 140, 248, 0.25);
+      border-radius: 20px;
+      padding: 22px 26px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-text h2 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .hero-text p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .stats-row {
+      display: flex;
+      gap: 12px;
+    }
+
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 10px 14px;
+      text-align: center;
+      min-width: 88px;
+    }
+
+    .stat-pill strong {
+      display: block;
+      font-size: 16px;
+      color: var(--accent-cyan);
+    }
+
+    .stat-pill span {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .category-section {
+      margin-bottom: 32px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title .diamond {
+      color: var(--accent-indigo);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .item-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .item-card:hover {
+      transform: translateY(-2px);
+      background: var(--bg-card-hover);
+      border-color: var(--border-glow);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .channel-tag {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      word-break: keep-all;
+      line-height: 1.4;
+    }
+
+    .channel-hash {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .card-cat-badge {
+      font-size: 11px;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 3px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .card-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .price-tag {
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .price-fixed {
+      color: var(--accent-emerald);
+    }
+
+    .price-inquiry {
+      color: var(--text-secondary);
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .card-add-btn {
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-primary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .card-add-btn:hover {
+      background: var(--accent-indigo);
+      border-color: var(--accent-indigo);
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 11, 0.72);
+      backdrop-filter: blur(6px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .overlay.open {
+      display: flex;
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 440px;
+      background: #141824;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 20px;
+      padding: 24px;
+    }
+
+    .modal h3 {
+      font-size: 18px;
+      margin-bottom: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-primary);
+      font-size: 14px;
+      outline: none;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 11, 0.65);
+      backdrop-filter: blur(4px);
+      z-index: 70;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-overlay.open {
+      display: flex;
+    }
+
+    .drawer {
+      width: 100%;
+      max-width: 390px;
+      background: #121622;
+      border-left: 1px solid var(--border-subtle);
+      height: 100%;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .drawer-items {
+      flex: 1;
+      overflow-y: auto;
+      margin: 16px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cart-row {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .cart-row-info {
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .cart-row-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      aside {
+        position: static;
+        max-height: none;
+      }
+      .cat-list {
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 6px;
+      }
+      .cat-btn {
+        width: auto;
+        white-space: nowrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge">최저가 / 1+1</span>
+        <h1 class="brand-title">록시 비법샵</h1>
+      </div>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="채널명 또는 카테고리 검색..." />
+        </div>
+        <button class="btn" id="openAddModalBtn">+ 항목 추가</button>
+        <button class="btn btn-primary" id="openCartBtn">
+          🛒 견적함 (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <div class="sidebar-panel">
+        <div class="sidebar-label">카테고리 목록</div>
+        <ul class="cat-list" id="categoryList"></ul>
+      </div>
+    </aside>
+
+    <main>
+      <div class="hero-banner">
+        <div class="hero-text">
+          <h2>⚡ ROXY — BEST PRICE, BETTER CHOICE</h2>
+          <p>용돈벌이 카테고리 전 품목 5,000원 고정 · 그 외 항목은 가격 문의 또는 직접 수정 가능</p>
+        </div>
+        <div class="stats-row">
+          <div class="stat-pill">
+            <strong id="totalItemCount">0개</strong>
+            <span>전체 등록 상품</span>
+          </div>
+          <div class="stat-pill">
+            <strong id="totalCatCount">0개</strong>
+            <span>카테고리</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="catalogContainer"></div>
+    </main>
+  </div>
+
+  <div class="overlay" id="itemModalOverlay">
+    <div class="modal">
+      <h3 id="modalTitle">상품 정보 수정</h3>
+      <div class="form-group">
+        <label>카테고리</label>
+        <select id="modalCategory"></select>
+      </div>
+      <div class="form-group">
+        <label>이모지</label>
+        <input type="text" id="modalEmoji" placeholder="예: 👑" />
+      </div>
+      <div class="form-group">
+        <label>상품(채널)명</label>
+        <input type="text" id="modalName" placeholder="예: 비법-일괄" />
+      </div>
+      <div class="form-group">
+        <label>가격 (숫자만 입력, 비워두면 '가격 문의'로 표시)</label>
+        <input type="number" id="modalPrice" placeholder="예: 5000 (미입력 시 가격 문의)" />
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="deleteItemBtn" style="margin-right:auto; color:#f87171; display:none;">삭제</button>
+        <button class="btn" id="closeModalBtn">취소</button>
+        <button class="btn btn-primary" id="saveItemBtn">저장</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer-overlay" id="cartDrawerOverlay">
+    <div class="drawer">
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <h3>🛒 선택 상품 견적함</h3>
+          <button class="btn" id="closeCartBtn">✕</button>
+        </div>
+        <p style="font-size:12.5px; color:var(--text-secondary); margin-top:6px;">
+          원하는 항목을 담아 한 번에 복사할 수 있습니다.
+        </p>
+      </div>
+
+      <div class="drawer-items" id="cartItemsContainer"></div>
+
+      <div style="border-top:1px solid var(--border-subtle); padding-top:16px;">
+        <div style="display:flex; justify-content:space-between; margin-bottom:6px; font-size:13.5px;">
+          <span style="color:var(--text-secondary);">확정 금액 합계</span>
+          <strong id="cartFixedSum" style="color:var(--accent-emerald);">0원</strong>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:14px; font-size:12.5px; color:var(--text-muted);">
+          <span>가격 문의 항목</span>
+          <span id="cartInquiryCount">0개</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn" id="clearCartBtn" style="flex:1; justify-content:center;">비우기</button>
+          <button class="btn btn-primary" id="copyCartBtn" style="flex:2; justify-content:center;">📋 목록 복사하기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const INITIAL_DATA = [
+        { id: 1, category: '비법 일괄', emoji: '👑', name: '비법-일괄', price: null },
+        { id: 2, category: '비법 일괄', emoji: '👑', name: '비법-100개-자료팩', price: null },
+        { id: 3, category: '비법 일괄', emoji: '👑', name: '비법-1000개-자료팩', price: null },
+
+        { id: 4, category: '패키지 할인상품', emoji: '📦', name: '인기-상품-패키지', price: null },
+        { id: 5, category: '패키지 할인상품', emoji: '📦', name: '카테고리-별-하나씩', price: null },
+        { id: 6, category: '패키지 할인상품', emoji: '📦', name: '디스코드-봇', price: null },
+        { id: 7, category: '패키지 할인상품', emoji: '📦', name: '✦첫구매전용｜5000원-할인', price: null },
+        { id: 8, category: '패키지 할인상품', emoji: '📦', name: '패키지-할인상품', price: null },
+
+        { id: 9, category: '용돈벌이', emoji: '💸', name: '초보자-용돈벌이-1', price: 5000 },
+        { id: 10, category: '용돈벌이', emoji: '💸', name: '초보자-용돈벌이-2', price: 5000 },
+        { id: 11, category: '용돈벌이', emoji: '💸', name: '개잘벌리는-용돈벌이-1', price: 5000 },
+        { id: 12, category: '용돈벌이', emoji: '💸', name: '개잘벌리는-용돈벌이-2', price: 5000 },
+        { id: 13, category: '용돈벌이', emoji: '💸', name: '마스터-용돈벌이', price: 5000 },
+        { id: 14, category: '용돈벌이', emoji: '💸', name: '자동화-용돈벌이-1', price: 5000 },
+        { id: 15, category: '용돈벌이', emoji: '💸', name: '초고수익-용돈벌이', price: 5000 },
+        { id: 16, category: '용돈벌이', emoji: '💸', name: '금지된-용돈벌이', price: 5000 },
+        { id: 17, category: '용돈벌이', emoji: '💡', name: '용돈벌이-세트', price: 5000 },
+
+        { id: 18, category: '인기상품 / 최고급 비법', emoji: '💼', name: '인스타-해킹툴', price: null },
+        { id: 19, category: '인기상품 / 최고급 비법', emoji: '💼', name: 'ip-변경', price: null },
+        { id: 20, category: '인기상품 / 최고급 비법', emoji: '💼', name: '종합-해킹툴', price: null },
+        { id: 21, category: '인기상품 / 최고급 비법', emoji: '💼', name: '토큰-체인저', price: null },
+        { id: 22, category: '인기상품 / 최고급 비법', emoji: '💼', name: '인스타-핵', price: null },
+        { id: 23, category: '인기상품 / 최고급 비법', emoji: '💼', name: '카지노-봇-소스', price: null },
+        { id: 24, category: '인기상품 / 최고급 비법', emoji: '💼', name: 'pc방-무제한', price: null },
+        { id: 25, category: '인기상품 / 최고급 비법', emoji: '💼', name: '신용카드-생성기', price: null },
+        { id: 26, category: '인기상품 / 최고급 비법', emoji: '💼', name: '디도스-비법', price: null },
+        { id: 27, category: '인기상품 / 최고급 비법', emoji: '💼', name: '비밀-해킹-자료', price: null },
+        { id: 28, category: '인기상품 / 최고급 비법', emoji: '💼', name: '디코-테러봇', price: null },
+        { id: 29, category: '인기상품 / 최고급 비법', emoji: '💼', name: '유튜브-프리미엄', price: null },
+        { id: 30, category: '인기상품 / 최고급 비법', emoji: '💼', name: '바카라-예측기', price: null },
+        { id: 31, category: '인기상품 / 최고급 비법', emoji: '💼', name: '로블-핵-실행기-및-스크립트', price: null },
+        { id: 32, category: '인기상품 / 최고급 비법', emoji: '💼', name: '종합-ai-탈옥', price: null },
+        { id: 33, category: '인기상품 / 최고급 비법', emoji: '💼', name: '자동-문상-자충', price: null },
+        { id: 34, category: '인기상품 / 최고급 비법', emoji: '💼', name: '카톡-로코', price: null },
+        { id: 35, category: '인기상품 / 최고급 비법', emoji: '💼', name: 'ㄷㅐ포통장-비법', price: null },
+
+        { id: 36, category: '중꽁', emoji: '🧰', name: '중꽁-팁', price: null },
+        { id: 37, category: '중꽁', emoji: '🧰', name: '중꽁-기기-중복법', price: null },
+        { id: 38, category: '중꽁', emoji: '🧰', name: '중꽁-업자-무한', price: null },
+        { id: 39, category: '중꽁', emoji: '🧰', name: '중꽁-라인업자-무한-사이트', price: null },
+        { id: 40, category: '중꽁', emoji: '🧰', name: '중꽁-사이트-중복법', price: null },
+        { id: 41, category: '중꽁', emoji: '💡', name: '중꽁-일괄', price: null },
+
+        { id: 42, category: '카카오톡', emoji: '📁', name: '카카오톡-계정-생성기', price: null },
+        { id: 43, category: '카카오톡', emoji: '📁', name: '카카오톡-해외계-비법', price: null },
+        { id: 44, category: '카카오톡', emoji: '📁', name: '카카오톡-방폭법', price: null },
+        { id: 45, category: '카카오톡', emoji: '📁', name: '카카오톡-영정-해제', price: null },
+        { id: 46, category: '카카오톡', emoji: '📁', name: '카카오톡-매크로', price: null },
+        { id: 47, category: '카카오톡', emoji: '📁', name: '카카오톡-로코', price: null },
+
+        { id: 48, category: '발로란트', emoji: '✳️', name: '발로란트-계정-생성기', price: null },
+        { id: 49, category: '발로란트', emoji: '✳️', name: '발로란트-vp-업자', price: null },
+        { id: 50, category: '발로란트', emoji: '✳️', name: '발로란트-vp-구매샵', price: null },
+        { id: 51, category: '발로란트', emoji: '✳️', name: '발로란트-강제-이메일-변경', price: null },
+        { id: 52, category: '발로란트', emoji: '✳️', name: '발로란트-에뮬', price: null },
+        { id: 53, category: '발로란트', emoji: '✳️', name: '발로란트-스푸퍼', price: null },
+        { id: 54, category: '발로란트', emoji: '✳️', name: '발로란트-체커', price: null },
+        { id: 55, category: '발로란트', emoji: '💡', name: '발로란트-일괄', price: null },
+
+        { id: 56, category: 'discord', emoji: '👾', name: '디코-역할봇', price: null },
+        { id: 57, category: 'discord', emoji: '👾', name: '디스코드-장식-업자', price: null },
+        { id: 58, category: 'discord', emoji: '👾', name: '디코-무료-장식', price: null },
+        { id: 59, category: 'discord', emoji: '👾', name: '디코-뒷매', price: null },
+        { id: 60, category: 'discord', emoji: '👾', name: '디코-테러봇', price: null },
+        { id: 61, category: 'discord', emoji: '👾', name: '디코계-무한생성', price: null },
+        { id: 62, category: 'discord', emoji: '👾', name: '디코-봇-스틸', price: null },
+        { id: 63, category: 'discord', emoji: '👾', name: '인증봇', price: null },
+        { id: 64, category: 'discord', emoji: '👾', name: '환영봇', price: null },
+        { id: 65, category: 'discord', emoji: '👾', name: '공지-투표봇', price: null },
+        { id: 66, category: 'discord', emoji: '👾', name: '역할선택봇', price: null },
+        { id: 67, category: 'discord', emoji: '👾', name: '티켓봇', price: null },
+        { id: 68, category: 'discord', emoji: '👾', name: '깔끔한-서버-템플릿', price: null },
+        { id: 69, category: 'discord', emoji: '👾', name: '디코-성인인증-뚫기', price: null },
+        { id: 70, category: 'discord', emoji: '👾', name: '디코-복구봇', price: null },
+
+        { id: 71, category: '비법', emoji: '⚜️', name: '문자-테러기', price: null },
+        { id: 72, category: '비법', emoji: '⚜️', name: 'sms-인증기', price: null },
+        { id: 73, category: '비법', emoji: '⚜️', name: 'spotify-무료-사용', price: null },
+        { id: 74, category: '비법', emoji: '⚜️', name: 'spotify-업그레이더', price: null },
+        { id: 75, category: '비법', emoji: '⚜️', name: 'ip-이미지-로거', price: null },
+        { id: 76, category: '비법', emoji: '⚜️', name: '종합-해킹툴', price: null },
+        { id: 77, category: '비법', emoji: '⚜️', name: 'spofity-업자-되는-방법', price: null },
+        { id: 78, category: '비법', emoji: '⚜️', name: '발로-랜계업자-비법', price: null },
+        { id: 79, category: '비법', emoji: '⚜️', name: '냥코-언벤툴', price: null },
+        { id: 80, category: '비법', emoji: '⚜️', name: '니트로-생성기', price: null },
+        { id: 81, category: '비법', emoji: '⚜️', name: '로블-ip-따기', price: null },
+        { id: 82, category: '비법', emoji: '⚜️', name: '국민-가상계좌', price: null },
+        { id: 83, category: '비법', emoji: '⚜️', name: '토큰-로그인', price: null },
+        { id: 84, category: '비법', emoji: '⚜️', name: '무료-자판기', price: null },
+        { id: 85, category: '비법', emoji: '⚜️', name: '서버-파일-분해기', price: null },
+        { id: 86, category: '비법', emoji: '⚜️', name: '브롤-영정-해제', price: null },
+        { id: 87, category: '비법', emoji: '⚜️', name: '브롤-핵', price: null },
+        { id: 88, category: '비법', emoji: '⚜️', name: '스크린타임-뚫기', price: null },
+        { id: 89, category: '비법', emoji: '⚜️', name: '모바일펜스-뚫기', price: null },
+        { id: 90, category: '비법', emoji: '⚜️', name: '깊카-생성기', price: null },
+        { id: 91, category: '비법', emoji: '⚜️', name: '간편-코인-지갑', price: null },
+        { id: 92, category: '비법', emoji: '⚜️', name: '제미나이-18개월-1400원-비법', price: null },
+        { id: 93, category: '비법', emoji: '⚜️', name: '서버-템플릿', price: null },
+        { id: 94, category: '비법', emoji: '⚜️', name: '각종-테러', price: null },
+        { id: 95, category: '비법', emoji: '⚜️', name: '일회용-이메일-인증', price: null },
+        { id: 96, category: '비법', emoji: '⚜️', name: '디즈니-체커기', price: null },
+        { id: 97, category: '비법', emoji: '⚜️', name: '모자이크-제거', price: null },
+        { id: 98, category: '비법', emoji: '⚜️', name: '멀티-계정-생성툴', price: null }
+      ];
+
+      const CATEGORIES = [
+        '비법 일괄',
+        '패키지 할인상품',
+        '용돈벌이',
+        '인기상품 / 최고급 비법',
+        '중꽁',
+        '카카오톡',
+        '발로란트',
+        'discord',
+        '비법'
+      ];
+
+      let items = INITIAL_DATA.map(d => ({ ...d }));
+      let cart = [];
+      let selectedCategory = 'ALL';
+      let searchQuery = '';
+      let editingId = null;
+
+      function formatPrice(price) {
+        if (price === null || price === undefined || price === '') {
+          return '<span class="price-tag price-inquiry">가격 문의</span>';
+        }
+        return `<span class="price-tag price-fixed">${Number(price).toLocaleString()}원</span>`;
+      }
+
+      function renderSidebar() {
+        const listEl = document.getElementById('categoryList');
+        if (!listEl) return;
+        listEl.innerHTML = '';
+
+        const allLi = document.createElement('li');
+        allLi.innerHTML = `
+          <button type="button" class="cat-btn ${selectedCategory === 'ALL' ? 'active' : ''}" data-cat="ALL">
+            <span>✦ 전체 보기</span>
+            <span class="cat-count">${items.length}</span>
+          </button>
+        `;
+        listEl.appendChild(allLi);
+
+        CATEGORIES.forEach(cat => {
+          const count = items.filter(i => i.category === cat).length;
+          const li = document.createElement('li');
+          li.innerHTML = `
+            <button type="button" class="cat-btn ${selectedCategory === cat ? 'active' : ''}" data-cat="${cat}">
+              <span>✦ ${cat}</span>
+              <span class="cat-count">${count}</span>
+            </button>
+          `;
+          listEl.appendChild(li);
+        });
+
+        listEl.querySelectorAll('.cat-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            selectedCategory = btn.getAttribute('data-cat');
+            renderSidebar();
+            renderCatalog();
+          });
+        });
+      }
+
+      function renderCatalog() {
+        const container = document.getElementById('catalogContainer');
+        if (!container) return;
+        container.innerHTML = '';
+
+        document.getElementById('totalItemCount').textContent = `${items.length}개`;
+        document.getElementById('totalCatCount').textContent = `${CATEGORIES.length}개`;
+
+        const filtered = items.filter(item => {
+          const matchCat = selectedCategory === 'ALL' || item.category === selectedCategory;
+          const q = searchQuery.trim().toLowerCase();
+          const matchQuery = !q ||
+            item.name.toLowerCase().includes(q) ||
+            item.category.toLowerCase().includes(q);
+          return matchCat && matchQuery;
+        });
+
+        if (filtered.length === 0) {
+          container.innerHTML = `<div class="empty-state">검색 조건에 일치하는 상품이 없습니다.</div>`;
+          return;
+        }
+
+        const targetCats = selectedCategory === 'ALL' ? CATEGORIES : [selectedCategory];
+
+        targetCats.forEach(cat => {
+          const catItems = filtered.filter(i => i.category === cat);
+          if (catItems.length === 0) return;
+
+          const section = document.createElement('section');
+          section.className = 'category-section';
+
+          section.innerHTML = `
+            <div class="section-header">
+              <h3 class="section-title"><span class="diamond">✦</span> ${cat}</h3>
+              <span style="font-size:12px; color:var(--text-muted);">${catItems.length}개 항목</span>
+            </div>
+            <div class="card-grid"></div>
+          `;
+
+          const grid = section.querySelector('.card-grid');
+
+          catItems.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'item-card';
+            card.innerHTML = `
+              <div class="card-top">
+                <div class="channel-tag">
+                  <span class="channel-hash">#</span>
+                  <span>${item.emoji} ⋮ ${item.name}</span>
+                </div>
+                <span class="card-cat-badge">${item.category}</span>
+              </div>
+              <div class="card-bottom">
+                ${formatPrice(item.price)}
+                <button type="button" class="card-add-btn" data-id="${item.id}">+ 담기</button>
+              </div>
+            `;
+
+            card.addEventListener('click', (e) => {
+              if (e.target && e.target.classList.contains('card-add-btn')) {
+                e.stopPropagation();
+                addToCart(item.id);
+                return;
+              }
+              openEditModal(item);
+            });
+
+            grid.appendChild(card);
+          });
+
+          container.appendChild(section);
+        });
+      }
+
+      const modalOverlay = document.getElementById('itemModalOverlay');
+      const modalCategory = document.getElementById('modalCategory');
+      const modalEmoji = document.getElementById('modalEmoji');
+      const modalName = document.getElementById('modalName');
+      const modalPrice = document.getElementById('modalPrice');
+      const deleteItemBtn = document.getElementById('deleteItemBtn');
+
+      function populateModalCategories() {
+        modalCategory.innerHTML = CATEGORIES.map(c => `<option value="${c}">${c}</option>`).join('');
+      }
+
+      function openAddModal() {
+        editingId = null;
+        document.getElementById('modalTitle').textContent = '새 상품 추가';
+        populateModalCategories();
+        modalCategory.value = selectedCategory === 'ALL' ? CATEGORIES[0] : selectedCategory;
+        modalEmoji.value = '⚜️';
+        modalName.value = '';
+        modalPrice.value = '';
+        deleteItemBtn.style.display = 'none';
+        modalOverlay.classList.add('open');
+      }
+
+      function openEditModal(item) {
+        editingId = item.id;
+        document.getElementById('modalTitle').textContent = '상품 정보 / 가격 수정';
+        populateModalCategories();
+        modalCategory.value = item.category;
+        modalEmoji.value = item.emoji;
+        modalName.value = item.name;
+        modalPrice.value = item.price !== null ? item.price : '';
+        deleteItemBtn.style.display = 'inline-flex';
+        modalOverlay.classList.add('open');
+      }
+
+      document.getElementById('openAddModalBtn').addEventListener('click', openAddModal);
+      document.getElementById('closeModalBtn').addEventListener('click', () => modalOverlay.classList.remove('open'));
+
+      document.getElementById('saveItemBtn').addEventListener('click', () => {
+        const name = modalName.value.trim();
+        if (!name) return alert('상품명을 입력해 주세요.');
+
+        const rawPrice = modalPrice.value.trim();
+        const parsedPrice = rawPrice === '' ? null : Number(rawPrice);
+
+        if (editingId) {
+          const idx = items.findIndex(i => i.id === editingId);
+          if (idx > -1) {
+            items[idx] = {
+              ...items[idx],
+              category: modalCategory.value,
+              emoji: modalEmoji.value.trim() || '⚜️',
+              name,
+              price: parsedPrice
+            };
+          }
+        } else {
+          items.push({
+            id: Date.now(),
+            category: modalCategory.value,
+            emoji: modalEmoji.value.trim() || '⚜️',
+            name,
+            price: parsedPrice
+          });
+        }
+
+        renderSidebar();
+        renderCatalog();
+        renderCart();
+        modalOverlay.classList.remove('open');
+      });
+
+      deleteItemBtn.addEventListener('click', () => {
+        if (!editingId) return;
+        items = items.filter(i => i.id !== editingId);
+        cart = cart.filter(id => id !== editingId);
+        renderSidebar();
+        renderCatalog();
+        renderCart();
+        modalOverlay.classList.remove('open');
+      });
+
+      function addToCart(id) {
+        cart.push(id);
+        renderCart();
+      }
+
+      function removeFromCart(index) {
+        cart.splice(index, 1);
+        renderCart();
+      }
+
+      function renderCart() {
+        document.getElementById('cartCount').textContent = cart.length;
+        const container = document.getElementById('cartItemsContainer');
+        container.innerHTML = '';
+
+        let fixedSum = 0;
+        let inquiryCount = 0;
+
+        if (cart.length === 0) {
+          container.innerHTML = `<div class="empty-state">담긴 상품이 없습니다.</div>`;
+        } else {
+          cart.forEach((id, idx) => {
+            const item = items.find(i => i.id === id);
+            if (!item) return;
+
+            if (item.price !== null) {
+              fixedSum += Number(item.price);
+            } else {
+              inquiryCount += 1;
+            }
+
+            const row = document.createElement('div');
+            row.className = 'cart-row';
+            row.innerHTML = `
+              <div>
+                <div class="cart-row-info">${item.emoji} ${item.name}</div>
+                <div class="cart-row-sub">${item.category} · ${item.price !== null ? Number(item.price).toLocaleString() + '원' : '가격 문의'}</div>
+              </div>
+              <button type="button" class="btn" style="padding:5px 9px; font-size:12px;">삭제</button>
+            `;
+            row.querySelector('button').addEventListener('click', () => removeFromCart(idx));
+            container.appendChild(row);
+          });
+        }
+
+        document.getElementById('cartFixedSum').textContent = `${fixedSum.toLocaleString()}원`;
+        document.getElementById('cartInquiryCount').textContent = `${inquiryCount}개`;
+      }
+
+      const cartOverlay = document.getElementById('cartDrawerOverlay');
+      document.getElementById('openCartBtn').addEventListener('click', () => cartOverlay.classList.add('open'));
+      document.getElementById('closeCartBtn').addEventListener('click', () => cartOverlay.classList.remove('open'));
+      document.getElementById('clearCartBtn').addEventListener('click', () => {
+        cart = [];
+        renderCart();
+      });
+
+      document.getElementById('copyCartBtn').addEventListener('click', () => {
+        if (cart.length === 0) return alert('견적함이 비어 있습니다.');
+        const lines = cart.map((id, idx) => {
+          const item = items.find(i => i.id === id);
+          if (!item) return '';
+          const priceText = item.price !== null ? `${Number(item.price).toLocaleString()}원` : '가격 문의';
+          return `${idx + 1}. [${item.category}] ${item.name} - ${priceText}`;
+        }).filter(Boolean);
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(lines.join('
+')).then(() => {
+            alert('선택한 상품 목록이 클립보드에 복사되었습니다.');
+          }).catch(() => {
+            prompt('아래 텍스트를 길게 눌러 복사하세요:', lines.join('
+'));
+          });
+        } else {
+          prompt('아래 텍스트를 길게 눌러 복사하세요:', lines.join('
+'));
+        }
+      });
+
+      document.getElementById('searchInput').addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderCatalog();
+      });
+
+      function initApp() {
+        renderSidebar();
+        renderCatalog();
+        renderCart();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
